@@ -1,0 +1,21 @@
+# Dataset (too large — download from UCI/Kaggle)
+*.xlsx
+*.xls
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+AGENTS.md
+.env
